@@ -8,8 +8,8 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/go-dev-frame/sponge/cmd/sponge/commands"
-	"github.com/go-dev-frame/sponge/cmd/sponge/commands/generate"
+	"github.com/richard8768/sponge/cmd/sponge/commands"
+	"github.com/richard8768/sponge/cmd/sponge/commands/generate"
 )
 
 func main() {
