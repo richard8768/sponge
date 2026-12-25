@@ -91,7 +91,7 @@ func runUpgradeCommand(targetVersion string) error {
 	ctx, _ := context.WithTimeout(context.Background(), time.Minute*3) //nolint
 	spongeVersion := "github.com/richard8768/sponge/cmd/sponge@" + targetVersion
 	if compareVersion(separatedVersion, targetVersion) {
-		spongeVersion = strings.ReplaceAll(spongeVersion, "go-dev-frame", "zhufuyi")
+		spongeVersion = strings.ReplaceAll(spongeVersion, "richard8768", "zhufuyi")
 	}
 	result := gobash.Run(ctx, "go", "install", spongeVersion)
 	for v := range result.StdOut {
@@ -124,9 +124,9 @@ func copyToTempDir(targetVersion string) (string, error) {
 	spongeDirName := ""
 	if targetVersion == latestVersion {
 		// find the new version of the sponge code directory
-		arg := fmt.Sprintf("%s/pkg/mod/github.com/go-dev-frame", gopath)
+		arg := fmt.Sprintf("%s/pkg/mod/github.com/richard8768", gopath)
 		if compareVersion(separatedVersion, targetVersion) {
-			arg = strings.ReplaceAll(arg, "go-dev-frame", "zhufuyi")
+			arg = strings.ReplaceAll(arg, "richard8768", "zhufuyi")
 		}
 		result, err = gobash.Exec("ls", adaptPathDelimiter(arg))
 		if err != nil {
@@ -135,15 +135,15 @@ func copyToTempDir(targetVersion string) (string, error) {
 
 		spongeDirName = getLatestVersion(string(result))
 		if spongeDirName == "" {
-			return "", fmt.Errorf("not found sponge directory in '$GOPATH/pkg/mod/github.com/go-dev-frame'")
+			return "", fmt.Errorf("not found sponge directory in '$GOPATH/pkg/mod/github.com/richard8768'")
 		}
 	} else {
 		spongeDirName = "sponge@" + targetVersion
 	}
 
-	srcDir := adaptPathDelimiter(fmt.Sprintf("%s/pkg/mod/github.com/go-dev-frame/%s", gopath, spongeDirName))
+	srcDir := adaptPathDelimiter(fmt.Sprintf("%s/pkg/mod/github.com/richard8768/%s", gopath, spongeDirName))
 	if compareVersion(separatedVersion, targetVersion) {
-		srcDir = strings.ReplaceAll(srcDir, "go-dev-frame", "zhufuyi")
+		srcDir = strings.ReplaceAll(srcDir, "richard8768", "zhufuyi")
 	}
 	destDir := adaptPathDelimiter(GetSpongeDir() + "/")
 	targetDir := adaptPathDelimiter(destDir + ".sponge")
@@ -228,7 +228,7 @@ func updateSpongeInternalPlugin(targetVersion string) error {
 	ctx, _ := context.WithTimeout(context.Background(), 3*time.Minute) //nolint
 	genGinVersion := "github.com/richard8768/sponge/cmd/protoc-gen-go-gin@" + targetVersion
 	if compareVersion(separatedVersion, targetVersion) {
-		genGinVersion = strings.ReplaceAll(genGinVersion, "go-dev-frame", "zhufuyi")
+		genGinVersion = strings.ReplaceAll(genGinVersion, "richard8768", "zhufuyi")
 	}
 	result := gobash.Run(ctx, "go", "install", genGinVersion)
 	for v := range result.StdOut {
@@ -241,7 +241,7 @@ func updateSpongeInternalPlugin(targetVersion string) error {
 	ctx, _ = context.WithTimeout(context.Background(), 3*time.Minute) //nolint
 	genRPCVersion := "github.com/richard8768/sponge/cmd/protoc-gen-go-rpc-tmpl@" + targetVersion
 	if compareVersion(separatedVersion, targetVersion) {
-		genRPCVersion = strings.ReplaceAll(genRPCVersion, "go-dev-frame", "zhufuyi")
+		genRPCVersion = strings.ReplaceAll(genRPCVersion, "richard8768", "zhufuyi")
 	}
 	result = gobash.Run(ctx, "go", "install", genRPCVersion)
 	for v := range result.StdOut {
@@ -256,7 +256,7 @@ func updateSpongeInternalPlugin(targetVersion string) error {
 		ctx, _ = context.WithTimeout(context.Background(), 3*time.Minute) //nolint
 		genJSONVersion := "github.com/richard8768/sponge/cmd/protoc-gen-json-field@" + targetVersion
 		if compareVersion(separatedVersion, targetVersion) {
-			genJSONVersion = strings.ReplaceAll(genJSONVersion, "go-dev-frame", "zhufuyi")
+			genJSONVersion = strings.ReplaceAll(genJSONVersion, "richard8768", "zhufuyi")
 		}
 		result = gobash.Run(ctx, "go", "install", genJSONVersion)
 		for v := range result.StdOut {
