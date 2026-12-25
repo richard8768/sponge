@@ -4,9 +4,9 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/go-dev-frame/sponge/pkg/mgo"
+	"github.com/richard8768/sponge/pkg/mgo"
 
-	"github.com/go-dev-frame/sponge/internal/config"
+	"github.com/richard8768/sponge/internal/config"
 )
 
 var (

@@ -15,8 +15,8 @@ import (
     "context"
     "fmt"
     "time"
-    "github.com/go-dev-frame/sponge/pkg/goredis"
-    "github.com/go-dev-frame/sponge/pkg/dlock"
+    "github.com/richard8768/sponge/pkg/goredis"
+    "github.com/richard8768/sponge/pkg/dlock"
 )
 
 func main() {
@@ -84,8 +84,8 @@ import (
     "context"
     "fmt"
     "time"
-    "github.com/go-dev-frame/sponge/pkg/etcdcli"
-    "github.com/go-dev-frame/sponge/pkg/dlock"
+    "github.com/richard8768/sponge/pkg/etcdcli"
+    "github.com/richard8768/sponge/pkg/dlock"
 )
 
 func main() {

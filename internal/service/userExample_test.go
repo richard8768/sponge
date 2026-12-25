@@ -7,16 +7,16 @@ import (
 	"github.com/DATA-DOG/go-sqlmock"
 	"github.com/stretchr/testify/assert"
 
-	"github.com/go-dev-frame/sponge/pkg/copier"
-	"github.com/go-dev-frame/sponge/pkg/gotest"
-	"github.com/go-dev-frame/sponge/pkg/utils"
+	"github.com/richard8768/sponge/pkg/copier"
+	"github.com/richard8768/sponge/pkg/gotest"
+	"github.com/richard8768/sponge/pkg/utils"
 
-	serverNameExampleV1 "github.com/go-dev-frame/sponge/api/serverNameExample/v1"
-	"github.com/go-dev-frame/sponge/api/types"
-	"github.com/go-dev-frame/sponge/internal/cache"
-	"github.com/go-dev-frame/sponge/internal/dao"
-	"github.com/go-dev-frame/sponge/internal/database"
-	"github.com/go-dev-frame/sponge/internal/model"
+	serverNameExampleV1 "github.com/richard8768/sponge/api/serverNameExample/v1"
+	"github.com/richard8768/sponge/api/types"
+	"github.com/richard8768/sponge/internal/cache"
+	"github.com/richard8768/sponge/internal/dao"
+	"github.com/richard8768/sponge/internal/database"
+	"github.com/richard8768/sponge/internal/model"
 )
 
 func newUserExampleService() *gotest.Service {

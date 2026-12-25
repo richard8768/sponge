@@ -5,9 +5,9 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/go-dev-frame/sponge/pkg/sgorm"
+	"github.com/richard8768/sponge/pkg/sgorm"
 
-	"github.com/go-dev-frame/sponge/internal/config"
+	"github.com/richard8768/sponge/internal/config"
 )
 
 var (

@@ -6,12 +6,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/go-dev-frame/sponge/pkg/cache"
-	"github.com/go-dev-frame/sponge/pkg/encoding"
-	"github.com/go-dev-frame/sponge/pkg/utils"
+	"github.com/richard8768/sponge/pkg/cache"
+	"github.com/richard8768/sponge/pkg/encoding"
+	"github.com/richard8768/sponge/pkg/utils"
 
-	"github.com/go-dev-frame/sponge/internal/database"
-	"github.com/go-dev-frame/sponge/internal/model"
+	"github.com/richard8768/sponge/internal/database"
+	"github.com/richard8768/sponge/internal/model"
 )
 
 const (

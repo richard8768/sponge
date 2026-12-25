@@ -10,7 +10,7 @@ package main
 import (
     "context"
     "fmt"
-    "github.com/go-dev-frame/sponge/pkg/grpc/client"
+    "github.com/richard8768/sponge/pkg/grpc/client"
     pb "google.golang.org/grpc/examples/helloworld/helloworld"
 )
 

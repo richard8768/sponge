@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/go-dev-frame/sponge/pkg/etcdcli"
+	"github.com/richard8768/sponge/pkg/etcdcli"
 	"go.uber.org/zap"
 )
 

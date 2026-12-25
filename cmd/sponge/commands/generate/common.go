@@ -19,11 +19,11 @@ import (
 
 	"github.com/huandu/xstrings"
 
-	"github.com/go-dev-frame/sponge/pkg/gobash"
-	"github.com/go-dev-frame/sponge/pkg/gofile"
-	"github.com/go-dev-frame/sponge/pkg/replacer"
-	"github.com/go-dev-frame/sponge/pkg/sql2code/parser"
-	"github.com/go-dev-frame/sponge/pkg/utils"
+	"github.com/richard8768/sponge/pkg/gobash"
+	"github.com/richard8768/sponge/pkg/gofile"
+	"github.com/richard8768/sponge/pkg/replacer"
+	"github.com/richard8768/sponge/pkg/sql2code/parser"
+	"github.com/richard8768/sponge/pkg/utils"
 )
 
 const (
@@ -1000,7 +1000,7 @@ func replaceTemplateFileContent(r replacer.Replacer, file string, crudInfo *pars
 
 	dstContent := buf.String()
 	if !strings.Contains(dstContent, "utils.") {
-		dstContent = strings.ReplaceAll(dstContent, `"github.com/go-dev-frame/sponge/pkg/utils"`, "")
+		dstContent = strings.ReplaceAll(dstContent, `"github.com/richard8768/sponge/pkg/utils"`, "")
 	}
 	if !strings.Contains(dstContent, "math.MaxInt32") {
 		dstContent = strings.ReplaceAll(dstContent, `"math"`, "")

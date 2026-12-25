@@ -3,12 +3,12 @@ package database
 import (
 	"time"
 
-	"github.com/go-dev-frame/sponge/pkg/logger"
-	"github.com/go-dev-frame/sponge/pkg/sgorm"
-	"github.com/go-dev-frame/sponge/pkg/sgorm/postgresql"
-	"github.com/go-dev-frame/sponge/pkg/utils"
+	"github.com/richard8768/sponge/pkg/logger"
+	"github.com/richard8768/sponge/pkg/sgorm"
+	"github.com/richard8768/sponge/pkg/sgorm/postgresql"
+	"github.com/richard8768/sponge/pkg/utils"
 
-	"github.com/go-dev-frame/sponge/internal/config"
+	"github.com/richard8768/sponge/internal/config"
 )
 
 // InitPostgresql connect postgresql

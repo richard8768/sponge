@@ -12,12 +12,12 @@ import (
 	"github.com/fatih/color"
 	"github.com/spf13/cobra"
 
-	"github.com/go-dev-frame/sponge/pkg/gobash"
-	"github.com/go-dev-frame/sponge/pkg/gofile"
-	"github.com/go-dev-frame/sponge/pkg/krand"
-	"github.com/go-dev-frame/sponge/pkg/replacer"
+	"github.com/richard8768/sponge/pkg/gobash"
+	"github.com/richard8768/sponge/pkg/gofile"
+	"github.com/richard8768/sponge/pkg/krand"
+	"github.com/richard8768/sponge/pkg/replacer"
 
-	"github.com/go-dev-frame/sponge/cmd/sponge/commands/generate"
+	"github.com/richard8768/sponge/cmd/sponge/commands/generate"
 )
 
 var (

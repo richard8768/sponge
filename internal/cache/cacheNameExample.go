@@ -6,10 +6,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/go-dev-frame/sponge/pkg/cache"
-	"github.com/go-dev-frame/sponge/pkg/encoding"
+	"github.com/richard8768/sponge/pkg/cache"
+	"github.com/richard8768/sponge/pkg/encoding"
 
-	"github.com/go-dev-frame/sponge/internal/database"
+	"github.com/richard8768/sponge/internal/database"
 )
 
 // delete the templates code start

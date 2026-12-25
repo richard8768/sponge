@@ -14,7 +14,7 @@ package main
 import (
     "context"
     "fmt"
-    "github.com/go-dev-frame/sponge/pkg/aicli/chatgpt"
+    "github.com/richard8768/sponge/pkg/aicli/chatgpt"
 )
 
 func main() {
@@ -48,7 +48,7 @@ package main
 import (
     "context"
     "fmt"
-    "github.com/go-dev-frame/sponge/pkg/aicli/deepseek"
+    "github.com/richard8768/sponge/pkg/aicli/deepseek"
 )
 
 func main() {
@@ -82,7 +82,7 @@ package main
 import (
     "context"
     "fmt"
-    "github.com/go-dev-frame/sponge/pkg/aicli/gemini"
+    "github.com/richard8768/sponge/pkg/aicli/gemini"
 )
 
 func main() {

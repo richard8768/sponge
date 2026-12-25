@@ -56,7 +56,7 @@ This means that the second request directly hit the cache, skipping the MySQL qu
 These spans are automatically generated, but often you may need to manually add custom spans. Here's an example of adding a span:
 
 ```go
-import "github.com/go-dev-frame/sponge/pkg/tracer"
+import "github.com/richard8768/sponge/pkg/tracer"
 
 tags := map[string]interface{}{"foo": "bar"}
 _, span := tracer.NewSpan(ctx, "spanName", tags)  

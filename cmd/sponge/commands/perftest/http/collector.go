@@ -27,8 +27,8 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/spf13/cobra"
 
-	"github.com/go-dev-frame/sponge/cmd/sponge/commands/perftest/common"
-	"github.com/go-dev-frame/sponge/pkg/gin/frontend"
+	"github.com/richard8768/sponge/cmd/sponge/commands/perftest/common"
+	"github.com/richard8768/sponge/pkg/gin/frontend"
 )
 
 // PerfTestCollectorCMD is the command for running collector performance test for HTTP API

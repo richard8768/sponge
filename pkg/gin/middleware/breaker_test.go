@@ -10,11 +10,11 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"github.com/go-dev-frame/sponge/pkg/container/group"
-	"github.com/go-dev-frame/sponge/pkg/gin/response"
-	"github.com/go-dev-frame/sponge/pkg/httpcli"
-	"github.com/go-dev-frame/sponge/pkg/shield/circuitbreaker"
-	"github.com/go-dev-frame/sponge/pkg/utils"
+	"github.com/richard8768/sponge/pkg/container/group"
+	"github.com/richard8768/sponge/pkg/gin/response"
+	"github.com/richard8768/sponge/pkg/httpcli"
+	"github.com/richard8768/sponge/pkg/shield/circuitbreaker"
+	"github.com/richard8768/sponge/pkg/utils"
 )
 
 func runCircuitBreakerHTTPServer() string {

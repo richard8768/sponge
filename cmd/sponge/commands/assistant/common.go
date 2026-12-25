@@ -11,14 +11,14 @@ import (
 
 	"github.com/fatih/color"
 
-	"github.com/go-dev-frame/sponge/pkg/aicli"
-	"github.com/go-dev-frame/sponge/pkg/aicli/chatgpt"
-	"github.com/go-dev-frame/sponge/pkg/aicli/deepseek"
-	"github.com/go-dev-frame/sponge/pkg/aicli/gemini"
-	"github.com/go-dev-frame/sponge/pkg/goast"
-	"github.com/go-dev-frame/sponge/pkg/gobash"
-	"github.com/go-dev-frame/sponge/pkg/gofile"
-	"github.com/go-dev-frame/sponge/pkg/utils"
+	"github.com/richard8768/sponge/pkg/aicli"
+	"github.com/richard8768/sponge/pkg/aicli/chatgpt"
+	"github.com/richard8768/sponge/pkg/aicli/deepseek"
+	"github.com/richard8768/sponge/pkg/aicli/gemini"
+	"github.com/richard8768/sponge/pkg/goast"
+	"github.com/richard8768/sponge/pkg/gobash"
+	"github.com/richard8768/sponge/pkg/gofile"
+	"github.com/richard8768/sponge/pkg/utils"
 )
 
 const (
@@ -110,13 +110,13 @@ import (
 	"golang.org/x/sync/singleflight"
 	"gorm.io/gorm"
 
-	"github.com/go-dev-frame/sponge/pkg/logger"
-	"github.com/go-dev-frame/sponge/pkg/sgorm/query"
-	"github.com/go-dev-frame/sponge/pkg/utils"
+	"github.com/richard8768/sponge/pkg/logger"
+	"github.com/richard8768/sponge/pkg/sgorm/query"
+	"github.com/richard8768/sponge/pkg/utils"
 
-	"github.com/go-dev-frame/sponge/internal/cache"
-	"github.com/go-dev-frame/sponge/internal/database"
-	"github.com/go-dev-frame/sponge/internal/model"
+	"github.com/richard8768/sponge/internal/cache"
+	"github.com/richard8768/sponge/internal/database"
+	"github.com/richard8768/sponge/internal/model"
 )
 
 var _ UserExampleDao = (*userExampleDao)(nil)
@@ -165,13 +165,13 @@ import (
 	"go.mongodb.org/mongo-driver/mongo/options"
 	"golang.org/x/sync/singleflight"
 
-	"github.com/go-dev-frame/sponge/pkg/logger"
-	"github.com/go-dev-frame/sponge/pkg/mgo"
-	"github.com/go-dev-frame/sponge/pkg/mgo/query"
+	"github.com/richard8768/sponge/pkg/logger"
+	"github.com/richard8768/sponge/pkg/mgo"
+	"github.com/richard8768/sponge/pkg/mgo/query"
 
-	"github.com/go-dev-frame/sponge/internal/cache"
-	"github.com/go-dev-frame/sponge/internal/database"
-	"github.com/go-dev-frame/sponge/internal/model"
+	"github.com/richard8768/sponge/internal/cache"
+	"github.com/richard8768/sponge/internal/database"
+	"github.com/richard8768/sponge/internal/model"
 )
 
 var _ UserExampleDao = (*userExampleDao)(nil)

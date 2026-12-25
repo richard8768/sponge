@@ -106,8 +106,8 @@ import (
 	"github.com/gin-gonic/gin"
 	"google.golang.org/grpc/metadata"
 
-	"github.com/go-dev-frame/sponge/pkg/gin/middleware"
-	"github.com/go-dev-frame/sponge/pkg/logger"
+	"github.com/richard8768/sponge/pkg/gin/middleware"
+	"github.com/richard8768/sponge/pkg/logger"
 
 	// import api service package here
 	"moduleNameExample/internal/service"
@@ -187,7 +187,7 @@ func {{.LowerName}}Middlewares(c *middlewareConfig) {
 package ecode
 
 import (
-	"github.com/go-dev-frame/sponge/pkg/errcode"
+	"github.com/richard8768/sponge/pkg/errcode"
 )
 
 {{- range .PbServices}}

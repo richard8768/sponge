@@ -7,13 +7,13 @@ import (
 	"flag"
 	"strconv"
 
-	"github.com/go-dev-frame/sponge/pkg/logger"
-	"github.com/go-dev-frame/sponge/pkg/stat"
-	"github.com/go-dev-frame/sponge/pkg/tracer"
+	"github.com/richard8768/sponge/pkg/logger"
+	"github.com/richard8768/sponge/pkg/stat"
+	"github.com/richard8768/sponge/pkg/tracer"
 
-	"github.com/go-dev-frame/sponge/configs"
-	"github.com/go-dev-frame/sponge/internal/config"
-	//"github.com/go-dev-frame/sponge/internal/database"
+	"github.com/richard8768/sponge/configs"
+	"github.com/richard8768/sponge/internal/config"
+	//"github.com/richard8768/sponge/internal/database"
 )
 
 var (

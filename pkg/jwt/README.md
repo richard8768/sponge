@@ -18,7 +18,7 @@ encapsulated functions:
 package main
 
 import (
-    "github.com/go-dev-frame/sponge/pkg/jwt"
+    "github.com/richard8768/sponge/pkg/jwt"
     "time"
 )
 
@@ -86,7 +86,7 @@ func main() {
 package main
 
 import (
-    "github.com/go-dev-frame/sponge/pkg/jwt"
+    "github.com/richard8768/sponge/pkg/jwt"
     "time"
 )
 

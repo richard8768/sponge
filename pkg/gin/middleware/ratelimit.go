@@ -7,8 +7,8 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"github.com/go-dev-frame/sponge/pkg/gin/response"
-	rl "github.com/go-dev-frame/sponge/pkg/shield/ratelimit"
+	"github.com/richard8768/sponge/pkg/gin/response"
+	rl "github.com/richard8768/sponge/pkg/shield/ratelimit"
 )
 
 // ErrLimitExceed is returned when the rate limiter is

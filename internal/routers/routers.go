@@ -10,15 +10,15 @@ import (
 	swaggerFiles "github.com/swaggo/files"
 	ginSwagger "github.com/swaggo/gin-swagger"
 
-	"github.com/go-dev-frame/sponge/pkg/errcode"
-	"github.com/go-dev-frame/sponge/pkg/gin/handlerfunc"
-	"github.com/go-dev-frame/sponge/pkg/gin/middleware"
-	"github.com/go-dev-frame/sponge/pkg/gin/middleware/metrics"
-	"github.com/go-dev-frame/sponge/pkg/gin/prof"
-	"github.com/go-dev-frame/sponge/pkg/logger"
+	"github.com/richard8768/sponge/pkg/errcode"
+	"github.com/richard8768/sponge/pkg/gin/handlerfunc"
+	"github.com/richard8768/sponge/pkg/gin/middleware"
+	"github.com/richard8768/sponge/pkg/gin/middleware/metrics"
+	"github.com/richard8768/sponge/pkg/gin/prof"
+	"github.com/richard8768/sponge/pkg/logger"
 
-	"github.com/go-dev-frame/sponge/docs"
-	"github.com/go-dev-frame/sponge/internal/config"
+	"github.com/richard8768/sponge/docs"
+	"github.com/richard8768/sponge/internal/config"
 )
 
 var (

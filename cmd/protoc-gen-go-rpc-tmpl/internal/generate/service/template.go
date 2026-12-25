@@ -35,8 +35,8 @@ import (
 
 	"google.golang.org/grpc"
 
-	//"github.com/go-dev-frame/sponge/pkg/grpc/interceptor"
-	//"github.com/go-dev-frame/sponge/pkg/logger"
+	//"github.com/richard8768/sponge/pkg/grpc/interceptor"
+	//"github.com/richard8768/sponge/pkg/logger"
 
 	// import api service package here
 	//"moduleNameExample/internal/cache"
@@ -248,7 +248,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/go-dev-frame/sponge/pkg/grpc/benchmark"
+	"github.com/richard8768/sponge/pkg/grpc/benchmark"
 
 	// import api service package here
 	"moduleNameExample/configs"
@@ -538,7 +538,7 @@ func Test_service_{{.LowerName}}_benchmark(t *testing.T) {
 package ecode
 
 import (
-	"github.com/go-dev-frame/sponge/pkg/errcode"
+	"github.com/richard8768/sponge/pkg/errcode"
 )
 
 {{- range .PbServices}}

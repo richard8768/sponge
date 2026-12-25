@@ -4,7 +4,7 @@
 package model
 
 import (
-	"github.com/go-dev-frame/sponge/pkg/sgorm"
+	"github.com/richard8768/sponge/pkg/sgorm"
 )
 
 // UserExample object fields mapping table

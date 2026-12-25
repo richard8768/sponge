@@ -8,9 +8,9 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	"github.com/go-dev-frame/sponge/pkg/container/group"
-	"github.com/go-dev-frame/sponge/pkg/errcode"
-	"github.com/go-dev-frame/sponge/pkg/shield/circuitbreaker"
+	"github.com/richard8768/sponge/pkg/container/group"
+	"github.com/richard8768/sponge/pkg/errcode"
+	"github.com/richard8768/sponge/pkg/shield/circuitbreaker"
 )
 
 // ErrNotAllowed error not allowed.

@@ -8,7 +8,7 @@ import (
 	"github.com/huandu/xstrings"
 	"github.com/spf13/cobra"
 
-	"github.com/go-dev-frame/sponge/pkg/replacer"
+	"github.com/richard8768/sponge/pkg/replacer"
 )
 
 // ConfigmapCommand generate k8s configmap command

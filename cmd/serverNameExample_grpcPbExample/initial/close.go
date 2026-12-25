@@ -4,12 +4,12 @@ import (
 	"context"
 	"time"
 
-	"github.com/go-dev-frame/sponge/pkg/app"
-	"github.com/go-dev-frame/sponge/pkg/logger"
-	"github.com/go-dev-frame/sponge/pkg/tracer"
+	"github.com/richard8768/sponge/pkg/app"
+	"github.com/richard8768/sponge/pkg/logger"
+	"github.com/richard8768/sponge/pkg/tracer"
 
-	"github.com/go-dev-frame/sponge/internal/config"
-	//"github.com/go-dev-frame/sponge/internal/database"
+	"github.com/richard8768/sponge/internal/config"
+	//"github.com/richard8768/sponge/internal/database"
 )
 
 // Close releasing resources after service exit

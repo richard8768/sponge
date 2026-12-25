@@ -14,9 +14,9 @@ import (
 	"gorm.io/gorm/schema"
 	"gorm.io/plugin/dbresolver"
 
-	"github.com/go-dev-frame/sponge/pkg/sgorm/dbclose"
-	"github.com/go-dev-frame/sponge/pkg/sgorm/glog"
-	"github.com/go-dev-frame/sponge/pkg/utils"
+	"github.com/richard8768/sponge/pkg/sgorm/dbclose"
+	"github.com/richard8768/sponge/pkg/sgorm/glog"
+	"github.com/richard8768/sponge/pkg/utils"
 )
 
 // Init mysql

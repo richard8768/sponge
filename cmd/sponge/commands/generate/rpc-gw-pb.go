@@ -8,7 +8,7 @@ import (
 	"github.com/huandu/xstrings"
 	"github.com/spf13/cobra"
 
-	"github.com/go-dev-frame/sponge/pkg/replacer"
+	"github.com/richard8768/sponge/pkg/replacer"
 )
 
 // RPCGwPbCommand generate grpc gateway server code base on protobuf file
@@ -262,7 +262,7 @@ func (g *rpcGwPbGenerator) addFields(r replacer.Replacer) []replacer.Field {
 		},
 		{
 			Old: g.moduleName + pkgPathSuffix,
-			New: "github.com/go-dev-frame/sponge/pkg",
+			New: "github.com/richard8768/sponge/pkg",
 		},
 		{ // replace the sponge version of the go.mod file
 			Old: spongeTemplateVersionMark,

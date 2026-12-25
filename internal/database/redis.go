@@ -4,10 +4,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/go-dev-frame/sponge/pkg/goredis"
-	"github.com/go-dev-frame/sponge/pkg/tracer"
+	"github.com/richard8768/sponge/pkg/goredis"
+	"github.com/richard8768/sponge/pkg/tracer"
 
-	"github.com/go-dev-frame/sponge/internal/config"
+	"github.com/richard8768/sponge/internal/config"
 )
 
 var (

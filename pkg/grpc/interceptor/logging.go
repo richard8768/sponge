@@ -11,8 +11,8 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	"github.com/go-dev-frame/sponge/pkg/errcode"
-	zapLog "github.com/go-dev-frame/sponge/pkg/logger"
+	"github.com/richard8768/sponge/pkg/errcode"
+	zapLog "github.com/richard8768/sponge/pkg/logger"
 )
 
 var contentMark = []byte(" ...... ")

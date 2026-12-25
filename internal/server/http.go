@@ -8,12 +8,12 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"github.com/go-dev-frame/sponge/pkg/app"
-	"github.com/go-dev-frame/sponge/pkg/httpsrv"
-	"github.com/go-dev-frame/sponge/pkg/servicerd/registry"
+	"github.com/richard8768/sponge/pkg/app"
+	"github.com/richard8768/sponge/pkg/httpsrv"
+	"github.com/richard8768/sponge/pkg/servicerd/registry"
 
-	"github.com/go-dev-frame/sponge/internal/config"
-	"github.com/go-dev-frame/sponge/internal/routers"
+	"github.com/richard8768/sponge/internal/config"
+	"github.com/richard8768/sponge/internal/routers"
 )
 
 var _ app.IServer = (*httpServer)(nil)

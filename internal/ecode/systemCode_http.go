@@ -2,7 +2,7 @@
 package ecode
 
 import (
-	"github.com/go-dev-frame/sponge/pkg/errcode"
+	"github.com/richard8768/sponge/pkg/errcode"
 )
 
 // http system level error code, error code range 10000~20000

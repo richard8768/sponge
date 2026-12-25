@@ -8,8 +8,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/go-dev-frame/sponge/pkg/shield/cpu"
-	"github.com/go-dev-frame/sponge/pkg/shield/window"
+	"github.com/richard8768/sponge/pkg/shield/cpu"
+	"github.com/richard8768/sponge/pkg/shield/window"
 )
 
 var (

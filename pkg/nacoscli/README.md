@@ -5,7 +5,7 @@ Get the configuration from the nacos configuration center.
 ### Example of use
 
 ```go
-	import "github.com/go-dev-frame/sponge/pkg/nacoscli"
+	import "github.com/richard8768/sponge/pkg/nacoscli"
 
 	// Way 1: setting parameters
 	a := &config{}

@@ -1,9 +1,9 @@
 package server
 
 import (
-	"github.com/go-dev-frame/sponge/pkg/servicerd/registry"
+	"github.com/richard8768/sponge/pkg/servicerd/registry"
 
-	"github.com/go-dev-frame/sponge/internal/config"
+	"github.com/richard8768/sponge/internal/config"
 )
 
 // HTTPOption setting up http

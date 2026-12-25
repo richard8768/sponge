@@ -9,8 +9,8 @@ import (
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials/insecure"
 
-	"github.com/go-dev-frame/sponge/pkg/grpc/interceptor"
-	"github.com/go-dev-frame/sponge/pkg/servicerd/registry"
+	"github.com/richard8768/sponge/pkg/grpc/interceptor"
+	"github.com/richard8768/sponge/pkg/servicerd/registry"
 )
 
 func TestWithDialOptions(t *testing.T) {

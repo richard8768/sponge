@@ -9,9 +9,9 @@ import (
 	"os"
 	"strings"
 
-	"github.com/go-dev-frame/sponge/pkg/gofile"
-	"github.com/go-dev-frame/sponge/pkg/sql2code/parser"
-	"github.com/go-dev-frame/sponge/pkg/utils"
+	"github.com/richard8768/sponge/pkg/gofile"
+	"github.com/richard8768/sponge/pkg/sql2code/parser"
+	"github.com/richard8768/sponge/pkg/utils"
 )
 
 // Args generate code arguments

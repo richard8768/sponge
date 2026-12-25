@@ -10,9 +10,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/go-dev-frame/sponge/cmd/sponge/commands/merge/module"
-	"github.com/go-dev-frame/sponge/pkg/gobash"
-	"github.com/go-dev-frame/sponge/pkg/gofile"
+	"github.com/richard8768/sponge/cmd/sponge/commands/merge/module"
+	"github.com/richard8768/sponge/pkg/gobash"
+	"github.com/richard8768/sponge/pkg/gofile"
 )
 
 const defaultFuzzyFilename = "*.go.gen20*"

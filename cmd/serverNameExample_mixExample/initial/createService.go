@@ -4,15 +4,15 @@ import (
 	"fmt"
 	"strconv"
 
-	"github.com/go-dev-frame/sponge/pkg/app"
-	"github.com/go-dev-frame/sponge/pkg/logger"
-	"github.com/go-dev-frame/sponge/pkg/servicerd/registry"
-	"github.com/go-dev-frame/sponge/pkg/servicerd/registry/consul"
-	"github.com/go-dev-frame/sponge/pkg/servicerd/registry/etcd"
-	"github.com/go-dev-frame/sponge/pkg/servicerd/registry/nacos"
+	"github.com/richard8768/sponge/pkg/app"
+	"github.com/richard8768/sponge/pkg/logger"
+	"github.com/richard8768/sponge/pkg/servicerd/registry"
+	"github.com/richard8768/sponge/pkg/servicerd/registry/consul"
+	"github.com/richard8768/sponge/pkg/servicerd/registry/etcd"
+	"github.com/richard8768/sponge/pkg/servicerd/registry/nacos"
 
-	"github.com/go-dev-frame/sponge/internal/config"
-	"github.com/go-dev-frame/sponge/internal/server"
+	"github.com/richard8768/sponge/internal/config"
+	"github.com/richard8768/sponge/internal/server"
 )
 
 // CreateServices create grpc or http service

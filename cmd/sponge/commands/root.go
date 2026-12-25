@@ -8,7 +8,7 @@ import (
 	"github.com/fatih/color"
 	"github.com/spf13/cobra"
 
-	"github.com/go-dev-frame/sponge/cmd/sponge/commands/generate"
+	"github.com/richard8768/sponge/cmd/sponge/commands/generate"
 )
 
 var (

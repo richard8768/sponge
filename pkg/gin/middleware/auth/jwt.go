@@ -7,9 +7,9 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"github.com/go-dev-frame/sponge/pkg/errcode"
-	"github.com/go-dev-frame/sponge/pkg/gin/response"
-	"github.com/go-dev-frame/sponge/pkg/jwt"
+	"github.com/richard8768/sponge/pkg/errcode"
+	"github.com/richard8768/sponge/pkg/gin/response"
+	"github.com/richard8768/sponge/pkg/jwt"
 )
 
 type SigningMethodHMAC = jwt.SigningMethodHMAC

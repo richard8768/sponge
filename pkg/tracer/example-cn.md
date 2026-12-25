@@ -59,7 +59,7 @@ make run
 这些span是自动生成的，很多时候需要手动添加自定义span，添加span示例：
 
 ```go
-import "github.com/go-dev-frame/sponge/pkg/tracer"
+import "github.com/richard8768/sponge/pkg/tracer"
 
 tags := map[string]interface{}{"foo": "bar"}
 _, span := tracer.NewSpan(ctx, "spanName", tags)  

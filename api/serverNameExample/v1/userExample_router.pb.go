@@ -6,8 +6,8 @@ import (
 	context "context"
 	errors "errors"
 	gin "github.com/gin-gonic/gin"
-	errcode "github.com/go-dev-frame/sponge/pkg/errcode"
-	middleware "github.com/go-dev-frame/sponge/pkg/gin/middleware"
+	errcode "github.com/richard8768/sponge/pkg/errcode"
+	middleware "github.com/richard8768/sponge/pkg/gin/middleware"
 	zap "go.uber.org/zap"
 	strings "strings"
 )

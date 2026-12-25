@@ -8,9 +8,9 @@ import (
 
 	"google.golang.org/grpc"
 
-	"github.com/go-dev-frame/sponge/internal/config"
-	"github.com/go-dev-frame/sponge/pkg/grpc/grpccli"
-	"github.com/go-dev-frame/sponge/pkg/logger"
+	"github.com/richard8768/sponge/internal/config"
+	"github.com/richard8768/sponge/pkg/grpc/grpccli"
+	"github.com/richard8768/sponge/pkg/logger"
 )
 
 var (

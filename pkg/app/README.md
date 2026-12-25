@@ -7,7 +7,7 @@ Start and stop services gracefully, using [errgroup](golang.org/x/sync/errgroup)
 ### Example of use
 
 ```go
-import "github.com/go-dev-frame/sponge/pkg/app"
+import "github.com/richard8768/sponge/pkg/app"
 
 func main() {
     initApp()

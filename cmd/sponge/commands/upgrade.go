@@ -11,9 +11,9 @@ import (
 	"github.com/fatih/color"
 	"github.com/spf13/cobra"
 
-	"github.com/go-dev-frame/sponge/pkg/gobash"
-	"github.com/go-dev-frame/sponge/pkg/gofile"
-	"github.com/go-dev-frame/sponge/pkg/utils"
+	"github.com/richard8768/sponge/pkg/gobash"
+	"github.com/richard8768/sponge/pkg/gofile"
+	"github.com/richard8768/sponge/pkg/utils"
 )
 
 // UpgradeCommand upgrade sponge binaries
@@ -89,7 +89,7 @@ func runUpgrade(targetVersion string) (string, error) {
 
 func runUpgradeCommand(targetVersion string) error {
 	ctx, _ := context.WithTimeout(context.Background(), time.Minute*3) //nolint
-	spongeVersion := "github.com/go-dev-frame/sponge/cmd/sponge@" + targetVersion
+	spongeVersion := "github.com/richard8768/sponge/cmd/sponge@" + targetVersion
 	if compareVersion(separatedVersion, targetVersion) {
 		spongeVersion = strings.ReplaceAll(spongeVersion, "go-dev-frame", "zhufuyi")
 	}
@@ -226,7 +226,7 @@ func getLatestVersion(s string) string {
 
 func updateSpongeInternalPlugin(targetVersion string) error {
 	ctx, _ := context.WithTimeout(context.Background(), 3*time.Minute) //nolint
-	genGinVersion := "github.com/go-dev-frame/sponge/cmd/protoc-gen-go-gin@" + targetVersion
+	genGinVersion := "github.com/richard8768/sponge/cmd/protoc-gen-go-gin@" + targetVersion
 	if compareVersion(separatedVersion, targetVersion) {
 		genGinVersion = strings.ReplaceAll(genGinVersion, "go-dev-frame", "zhufuyi")
 	}
@@ -239,7 +239,7 @@ func updateSpongeInternalPlugin(targetVersion string) error {
 	}
 
 	ctx, _ = context.WithTimeout(context.Background(), 3*time.Minute) //nolint
-	genRPCVersion := "github.com/go-dev-frame/sponge/cmd/protoc-gen-go-rpc-tmpl@" + targetVersion
+	genRPCVersion := "github.com/richard8768/sponge/cmd/protoc-gen-go-rpc-tmpl@" + targetVersion
 	if compareVersion(separatedVersion, targetVersion) {
 		genRPCVersion = strings.ReplaceAll(genRPCVersion, "go-dev-frame", "zhufuyi")
 	}
@@ -254,7 +254,7 @@ func updateSpongeInternalPlugin(targetVersion string) error {
 	// v1.x.x version does not support protoc-gen-json-field
 	if !strings.HasPrefix(targetVersion, "v1") {
 		ctx, _ = context.WithTimeout(context.Background(), 3*time.Minute) //nolint
-		genJSONVersion := "github.com/go-dev-frame/sponge/cmd/protoc-gen-json-field@" + targetVersion
+		genJSONVersion := "github.com/richard8768/sponge/cmd/protoc-gen-json-field@" + targetVersion
 		if compareVersion(separatedVersion, targetVersion) {
 			genJSONVersion = strings.ReplaceAll(genJSONVersion, "go-dev-frame", "zhufuyi")
 		}

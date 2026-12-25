@@ -20,8 +20,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/go-dev-frame/sponge/pkg/logger"
-	"github.com/go-dev-frame/sponge/pkg/rabbitmq"
+	"github.com/richard8768/sponge/pkg/logger"
+	"github.com/richard8768/sponge/pkg/rabbitmq"
 )
 
 var (
@@ -346,8 +346,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/go-dev-frame/sponge/pkg/logger"
-	"github.com/go-dev-frame/sponge/pkg/rabbitmq"
+	"github.com/richard8768/sponge/pkg/logger"
+	"github.com/richard8768/sponge/pkg/rabbitmq"
 )
 
 var (
@@ -728,8 +728,8 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/go-dev-frame/sponge/pkg/logger"
-	"github.com/go-dev-frame/sponge/pkg/rabbitmq"
+	"github.com/richard8768/sponge/pkg/logger"
+	"github.com/richard8768/sponge/pkg/rabbitmq"
 )
 
 var url = "amqp://guest:guest@127.0.0.1:5672/"

@@ -11,7 +11,7 @@ import (
 
 	"github.com/redis/go-redis/v9"
 
-	"github.com/go-dev-frame/sponge/pkg/encoding"
+	"github.com/richard8768/sponge/pkg/encoding"
 )
 
 // CacheNotFound no hit cache

@@ -25,7 +25,7 @@ import (
 	"runtime"
 	"time"
 
-	"github.com/go-dev-frame/sponge/pkg/process"
+	"github.com/richard8768/sponge/pkg/process"
 )
 
 func main() {

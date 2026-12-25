@@ -6,11 +6,11 @@ import (
 	"github.com/gin-gonic/gin"
 	"google.golang.org/grpc/metadata"
 
-	"github.com/go-dev-frame/sponge/pkg/gin/middleware"
-	"github.com/go-dev-frame/sponge/pkg/logger"
+	"github.com/richard8768/sponge/pkg/gin/middleware"
+	"github.com/richard8768/sponge/pkg/logger"
 
-	serverNameExampleV1 "github.com/go-dev-frame/sponge/api/serverNameExample/v1"
-	"github.com/go-dev-frame/sponge/internal/service"
+	serverNameExampleV1 "github.com/richard8768/sponge/api/serverNameExample/v1"
+	"github.com/richard8768/sponge/internal/service"
 )
 
 func init() {

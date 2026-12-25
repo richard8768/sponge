@@ -3,9 +3,9 @@ package types
 import (
 	"time"
 
-	"github.com/go-dev-frame/sponge/pkg/mgo/query"
+	"github.com/richard8768/sponge/pkg/mgo/query"
 
-	"github.com/go-dev-frame/sponge/internal/model"
+	"github.com/richard8768/sponge/internal/model"
 )
 
 var _ time.Time

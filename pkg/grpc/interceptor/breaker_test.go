@@ -8,9 +8,9 @@ import (
 	"github.com/stretchr/testify/assert"
 	"google.golang.org/grpc"
 
-	"github.com/go-dev-frame/sponge/pkg/container/group"
-	"github.com/go-dev-frame/sponge/pkg/errcode"
-	"github.com/go-dev-frame/sponge/pkg/shield/circuitbreaker"
+	"github.com/richard8768/sponge/pkg/container/group"
+	"github.com/richard8768/sponge/pkg/errcode"
+	"github.com/richard8768/sponge/pkg/shield/circuitbreaker"
 	"google.golang.org/grpc/codes"
 )
 

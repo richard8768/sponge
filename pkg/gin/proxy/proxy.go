@@ -5,7 +5,7 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"github.com/go-dev-frame/sponge/pkg/proxykit"
+	"github.com/richard8768/sponge/pkg/proxykit"
 )
 
 // Proxy is a proxy server.

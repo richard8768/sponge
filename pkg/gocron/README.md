@@ -17,8 +17,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/go-dev-frame/sponge/pkg/gocron"
-	"github.com/go-dev-frame/sponge/pkg/logger"
+	"github.com/richard8768/sponge/pkg/gocron"
+	"github.com/richard8768/sponge/pkg/logger"
 )
 
 var task1 = func() {

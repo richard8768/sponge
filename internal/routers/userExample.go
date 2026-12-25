@@ -3,7 +3,7 @@ package routers
 import (
 	"github.com/gin-gonic/gin"
 
-	"github.com/go-dev-frame/sponge/internal/handler"
+	"github.com/richard8768/sponge/internal/handler"
 )
 
 func init() {

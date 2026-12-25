@@ -11,7 +11,7 @@ import (
     "fmt"
     "time"
 
-    "github.com/go-dev-frame/sponge/pkg/copier"
+    "github.com/richard8768/sponge/pkg/copier"
 )
 
 type Model struct {

@@ -11,7 +11,7 @@
 ### Default jwt
 
 ```go
-    import "github.com/go-dev-frame/sponge/pkg/jwt/old_jwt"
+    import "github.com/richard8768/sponge/pkg/jwt/old_jwt"
 
     jwt.Init(
         // jwt.WithSigningKey("123456"),   // key
@@ -42,7 +42,7 @@
 ### Custom jwt
 
 ```go
-    import "github.com/go-dev-frame/sponge/pkg/jwt/old_jwt"
+    import "github.com/richard8768/sponge/pkg/jwt/old_jwt"
 
     jwt.Init(
         // jwt.WithSigningKey("123456"),   // key

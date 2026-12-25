@@ -5,10 +5,10 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/go-dev-frame/sponge/cmd/sponge/commands/perftest/common"
-	"github.com/go-dev-frame/sponge/cmd/sponge/commands/perftest/grpc"
-	"github.com/go-dev-frame/sponge/cmd/sponge/commands/perftest/http"
-	"github.com/go-dev-frame/sponge/cmd/sponge/commands/perftest/websocket"
+	"github.com/richard8768/sponge/cmd/sponge/commands/perftest/common"
+	"github.com/richard8768/sponge/cmd/sponge/commands/perftest/grpc"
+	"github.com/richard8768/sponge/cmd/sponge/commands/perftest/http"
+	"github.com/richard8768/sponge/cmd/sponge/commands/perftest/websocket"
 )
 
 func main() {

@@ -9,7 +9,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/go-dev-frame/sponge/pkg/goast"
+	"github.com/richard8768/sponge/pkg/goast"
 )
 
 // define the extracted information structure

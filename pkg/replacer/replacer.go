@@ -12,7 +12,7 @@ import (
 	"text/template"
 	"time"
 
-	"github.com/go-dev-frame/sponge/pkg/gofile"
+	"github.com/richard8768/sponge/pkg/gofile"
 )
 
 var _ Replacer = (*replacerInfo)(nil)

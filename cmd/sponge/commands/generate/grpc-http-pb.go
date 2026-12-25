@@ -8,7 +8,7 @@ import (
 	"github.com/huandu/xstrings"
 	"github.com/spf13/cobra"
 
-	"github.com/go-dev-frame/sponge/pkg/replacer"
+	"github.com/richard8768/sponge/pkg/replacer"
 )
 
 // GRPCAndHTTPPbCommand generate grpc+http servers code based on protobuf file
@@ -288,7 +288,7 @@ func (g *httpAndGRPCPbGenerator) addFields(r replacer.Replacer) []replacer.Field
 		},
 		{
 			Old: g.moduleName + pkgPathSuffix,
-			New: "github.com/go-dev-frame/sponge/pkg",
+			New: "github.com/richard8768/sponge/pkg",
 		},
 		{ // replace the sponge version of the go.mod file
 			Old: spongeTemplateVersionMark,
@@ -357,7 +357,7 @@ func (g *httpAndGRPCPbGenerator) addFields(r replacer.Replacer) []replacer.Field
 			New: "// implemented on port 8283",
 		},
 		{
-			Old: `"github.com/go-dev-frame/sponge/pkg/gin/prof"`,
+			Old: `"github.com/richard8768/sponge/pkg/gin/prof"`,
 			New: "",
 		},
 		{

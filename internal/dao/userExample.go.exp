@@ -8,13 +8,13 @@ import (
 	"golang.org/x/sync/singleflight"
 	"gorm.io/gorm"
 
-	"github.com/go-dev-frame/sponge/pkg/logger"
-	"github.com/go-dev-frame/sponge/pkg/sgorm/query"
-	"github.com/go-dev-frame/sponge/pkg/utils"
+	"github.com/richard8768/sponge/pkg/logger"
+	"github.com/richard8768/sponge/pkg/sgorm/query"
+	"github.com/richard8768/sponge/pkg/utils"
 
-	"github.com/go-dev-frame/sponge/internal/cache"
-	"github.com/go-dev-frame/sponge/internal/database"
-	"github.com/go-dev-frame/sponge/internal/model"
+	"github.com/richard8768/sponge/internal/cache"
+	"github.com/richard8768/sponge/internal/database"
+	"github.com/richard8768/sponge/internal/model"
 )
 
 var _ UserExampleDao = (*userExampleDao)(nil)

@@ -7,12 +7,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/go-dev-frame/sponge/pkg/grpc/benchmark"
+	"github.com/richard8768/sponge/pkg/grpc/benchmark"
 
-	serverNameExampleV1 "github.com/go-dev-frame/sponge/api/serverNameExample/v1"
-	"github.com/go-dev-frame/sponge/api/types"
-	"github.com/go-dev-frame/sponge/configs"
-	"github.com/go-dev-frame/sponge/internal/config"
+	serverNameExampleV1 "github.com/richard8768/sponge/api/serverNameExample/v1"
+	"github.com/richard8768/sponge/api/types"
+	"github.com/richard8768/sponge/configs"
+	"github.com/richard8768/sponge/internal/config"
 )
 
 // Test each method of userExample via the rpc client

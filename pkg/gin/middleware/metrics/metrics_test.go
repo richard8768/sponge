@@ -8,8 +8,8 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/stretchr/testify/assert"
 
-	"github.com/go-dev-frame/sponge/pkg/gin/handlerfunc"
-	"github.com/go-dev-frame/sponge/pkg/utils"
+	"github.com/richard8768/sponge/pkg/gin/handlerfunc"
+	"github.com/richard8768/sponge/pkg/utils"
 )
 
 func TestMetrics(t *testing.T) {

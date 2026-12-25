@@ -7,7 +7,7 @@ Parsing yaml, json, toml configuration files to go struct.
 ### Example of use
 
 ```go
-    import "github.com/go-dev-frame/sponge/pkg/conf"
+    import "github.com/richard8768/sponge/pkg/conf"
 
     // Way 1: No listening configuration file
     config := &App{}

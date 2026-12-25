@@ -2,9 +2,9 @@
 package main
 
 import (
-	"github.com/go-dev-frame/sponge/pkg/app"
+	"github.com/richard8768/sponge/pkg/app"
 
-	"github.com/go-dev-frame/sponge/cmd/serverNameExample_grpcGwPbExample/initial"
+	"github.com/richard8768/sponge/cmd/serverNameExample_grpcGwPbExample/initial"
 )
 
 func main() {

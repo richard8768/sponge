@@ -3,7 +3,7 @@
 package config
 
 import (
-	"github.com/go-dev-frame/sponge/pkg/conf"
+	"github.com/richard8768/sponge/pkg/conf"
 )
 
 func NewCenter(configFile string) (*Center, error) {

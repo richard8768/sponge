@@ -16,7 +16,7 @@ package main
 import (
 	"fmt"
 	"github.com/IBM/sarama"
-	"github.com/go-dev-frame/sponge/pkg/kafka"
+	"github.com/richard8768/sponge/pkg/kafka"
 )
 
 func main() {
@@ -62,7 +62,7 @@ import (
 	"fmt"
 	"time"
 	"github.com/IBM/sarama"
-	"github.com/go-dev-frame/sponge/pkg/kafka"
+	"github.com/richard8768/sponge/pkg/kafka"
 )
 
 func main() {
@@ -114,7 +114,7 @@ import (
 	"time"
 	"context"
 	"github.com/IBM/sarama"
-	"github.com/go-dev-frame/sponge/pkg/kafka"
+	"github.com/richard8768/sponge/pkg/kafka"
 )
 
 func main() {
@@ -154,7 +154,7 @@ import (
 	"time"
 	"context"
 	"github.com/IBM/sarama"
-	"github.com/go-dev-frame/sponge/pkg/kafka"
+	"github.com/richard8768/sponge/pkg/kafka"
 )
 
 func main() {
@@ -189,7 +189,7 @@ package main
 
 import (    
 	"fmt"
-	"github.com/go-dev-frame/sponge/pkg/kafka"    
+	"github.com/richard8768/sponge/pkg/kafka"    
 )
 
 func main() {

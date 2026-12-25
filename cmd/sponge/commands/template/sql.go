@@ -9,10 +9,10 @@ import (
 	"github.com/fatih/color"
 	"github.com/spf13/cobra"
 
-	"github.com/go-dev-frame/sponge/pkg/gofile"
-	"github.com/go-dev-frame/sponge/pkg/replacer"
-	"github.com/go-dev-frame/sponge/pkg/sql2code"
-	"github.com/go-dev-frame/sponge/pkg/sql2code/parser"
+	"github.com/richard8768/sponge/pkg/gofile"
+	"github.com/richard8768/sponge/pkg/replacer"
+	"github.com/richard8768/sponge/pkg/sql2code"
+	"github.com/richard8768/sponge/pkg/sql2code/parser"
 )
 
 var (

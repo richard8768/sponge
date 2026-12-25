@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/go-dev-frame/sponge/pkg/servicerd/registry"
+	"github.com/richard8768/sponge/pkg/servicerd/registry"
 )
 
 func newServiceSet() *serviceSet {

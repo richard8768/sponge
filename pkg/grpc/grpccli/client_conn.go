@@ -8,10 +8,10 @@ import (
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials/insecure"
 
-	"github.com/go-dev-frame/sponge/pkg/grpc/gtls"
-	"github.com/go-dev-frame/sponge/pkg/grpc/interceptor"
-	"github.com/go-dev-frame/sponge/pkg/logger"
-	"github.com/go-dev-frame/sponge/pkg/servicerd/discovery"
+	"github.com/richard8768/sponge/pkg/grpc/gtls"
+	"github.com/richard8768/sponge/pkg/grpc/interceptor"
+	"github.com/richard8768/sponge/pkg/logger"
+	"github.com/richard8768/sponge/pkg/servicerd/discovery"
 )
 
 // NewClient creates a new grpc client
