@@ -5,7 +5,7 @@
 
 **(1) elasticsearch服务**
 
-这是 [elasticsearch服务的启动脚本](https://github.com/go-dev-frame/sponge/tree/main/test/server/elasticsearch)，`.env`文件是elasticsearch的启动配置，启动elasticsearch服务：
+这是 [elasticsearch服务的启动脚本](https://github.com/richard8768/sponge/tree/main/test/server/elasticsearch)，`.env`文件是elasticsearch的启动配置，启动elasticsearch服务：
 
 > docker-compose up -d
 
@@ -13,7 +13,7 @@
 
 **(2) jaeger服务**
 
-这是 [jaeger服务的启动脚本](https://github.com/go-dev-frame/sponge/tree/main/test/server/jaeger)，`.env`文件是配置jaeger信息，启动jaeger服务：
+这是 [jaeger服务的启动脚本](https://github.com/richard8768/sponge/tree/main/test/server/jaeger)，`.env`文件是配置jaeger信息，启动jaeger服务：
 
 > docker-compose up -d
 
@@ -25,7 +25,7 @@
 
 以`⓵基于sql创建web服务`代码为例，修改配置文件`configs/user.yml`，开启链路追踪功能(字段enableTrace)，并且填写jaeger配置信息。
 
-如果想跟踪redis，启用redis缓存，把yaml配置文件里的缓存类型字段**cacheType**值改为redis，并配置redis地址，同时在本地使用docker启动redis服务，这是[redis服务启动脚本](https://github.com/go-dev-frame/sponge/tree/main/test/server/redis)。
+如果想跟踪redis，启用redis缓存，把yaml配置文件里的缓存类型字段**cacheType**值改为redis，并配置redis地址，同时在本地使用docker启动redis服务，这是[redis服务启动脚本](https://github.com/richard8768/sponge/tree/main/test/server/redis)。
 
 运行web服务：
 
@@ -70,7 +70,7 @@ defer span.End()
 
 ### 多服务链路追踪示例
 
-以一个极简版的电商微服务集群为例，点击查看[源码](https://github.com/go-dev-frame/sponge_examples/tree/main/6_micro-cluster)，一个共四个服务**shopgw**、**product**、**inventory**、**comment**，分别修改4个服务yaml配置(在configs目录下)，开启链路追踪功能，并且填写jaeger配置信息。
+以一个极简版的电商微服务集群为例，点击查看[源码](https://github.com/richard8768/sponge_examples/tree/main/6_micro-cluster)，一个共四个服务**shopgw**、**product**、**inventory**、**comment**，分别修改4个服务yaml配置(在configs目录下)，开启链路追踪功能，并且填写jaeger配置信息。
 
 在 **product**、**inventory**、**comment** 三个服务的**internal/service**目录下找到模板文件，填充代码替代`panic("implement me")`，使得代码可以正常执行，并且手动添加一个**span**，添加随机延时。
 

@@ -88,7 +88,7 @@ go env GOBIN  # Verify configuration success, non-empty output indicates success
 
 2. Install sponge:
    ```bash
-   go install github.com/go-dev-frame/sponge/cmd/sponge@latest
+   go install github.com/richard8768/sponge/cmd/sponge@latest
    sponge init          # Initialize and install dependencies
    sponge plugins       # View installed plugins
    sponge -v            # View version

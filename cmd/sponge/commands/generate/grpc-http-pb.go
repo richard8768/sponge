@@ -283,7 +283,7 @@ func (g *httpAndGRPCPbGenerator) addFields(r replacer.Replacer) []replacer.Field
 			New: protoShellServiceAndHandlerCode,
 		},
 		{
-			Old: "github.com/go-dev-frame/sponge",
+			Old: "github.com/richard8768/sponge",
 			New: g.moduleName,
 		},
 		{
@@ -362,7 +362,7 @@ func (g *httpAndGRPCPbGenerator) addFields(r replacer.Replacer) []replacer.Field
 		},
 		{
 			Old: "reference-db-config-url",
-			New: "Reference: https://github.com/go-dev-frame/sponge/blob/main/configs/serverNameExample.yml#L87",
+			New: "Reference: https://github.com/richard8768/sponge/blob/main/configs/serverNameExample.yml#L87",
 		},
 	}...)
 

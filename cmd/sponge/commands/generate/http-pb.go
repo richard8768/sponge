@@ -257,7 +257,7 @@ func (g *httpPbGenerator) addFields(r replacer.Replacer) []replacer.Field {
 			New: protoShellHandlerCode,
 		},
 		{
-			Old: "github.com/go-dev-frame/sponge",
+			Old: "github.com/richard8768/sponge",
 			New: g.moduleName,
 		},
 		{

@@ -4,7 +4,7 @@ Distributed tracing uses Jaeger for tracing and Elasticsearch for storage. You c
 
 **(1) Elasticsearch Service**
 
-Here is the [script for starting the Elasticsearch service](https://github.com/go-dev-frame/sponge/tree/main/test/server/elasticsearch). The `.env` file contains Elasticsearch configuration. To start the Elasticsearch service, run:
+Here is the [script for starting the Elasticsearch service](https://github.com/richard8768/sponge/tree/main/test/server/elasticsearch). The `.env` file contains Elasticsearch configuration. To start the Elasticsearch service, run:
 
 > docker-compose up -d
 
@@ -12,7 +12,7 @@ Here is the [script for starting the Elasticsearch service](https://github.com/g
 
 **(2) Jaeger Service**
 
-Here is the [script for starting the Jaeger service](https://github.com/go-dev-frame/sponge/tree/main/test/server/jaeger). The `.env` file contains Jaeger configuration. To start the Jaeger service, run:
+Here is the [script for starting the Jaeger service](https://github.com/richard8768/sponge/tree/main/test/server/jaeger). The `.env` file contains Jaeger configuration. To start the Jaeger service, run:
 
 > docker-compose up -d
 
@@ -24,7 +24,7 @@ Access the Jaeger query homepage in your browser at [http://localhost:16686](htt
 
 Taking the code for the `⓵ Web Service Based on SQL` as an example, modify the configuration file `configs/user.yml` to enable distributed tracing (set the `enableTrace` field to true) and provide Jaeger configuration details.
 
-If you want to trace Redis and use Redis caching, change the cache type field **cacheType** to "redis" in the YAML configuration file and configure the Redis address. Additionally, start a Redis service locally using Docker with this [script](https://github.com/go-dev-frame/sponge/tree/main/test/server/redis).
+If you want to trace Redis and use Redis caching, change the cache type field **cacheType** to "redis" in the YAML configuration file and configure the Redis address. Additionally, start a Redis service locally using Docker with this [script](https://github.com/richard8768/sponge/tree/main/test/server/redis).
 
 Run the web service:
 
@@ -67,7 +67,7 @@ defer span.End()
 
 ### Multi-Service Distributed Tracing Example
 
-Taking a simplified e-commerce microservices cluster as an example, you can see the [source code here](https://github.com/go-dev-frame/sponge_examples/tree/main/6_micro-cluster). This cluster consists of four services: **shopgw**, **product**, **inventory**, and **comment**. Modify the YAML configuration for each of these services (located in the `configs` directory) to enable distributed tracing and provide Jaeger configuration details.
+Taking a simplified e-commerce microservices cluster as an example, you can see the [source code here](https://github.com/richard8768/sponge_examples/tree/main/6_micro-cluster). This cluster consists of four services: **shopgw**, **product**, **inventory**, and **comment**. Modify the YAML configuration for each of these services (located in the `configs` directory) to enable distributed tracing and provide Jaeger configuration details.
 
 In the **product**, **inventory**, and **comment** services, locate the template files in the **internal/service** directory and replace `panic("implement me")` with code that allows the service to run correctly. Additionally, manually add a **span** and introduce random delays in the code.
 

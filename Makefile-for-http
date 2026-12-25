@@ -1,6 +1,6 @@
 SHELL := /bin/bash
 
-PROJECT_NAME := "github.com/go-dev-frame/sponge"
+PROJECT_NAME := "github.com/richard8768/sponge"
 PKG := "$(PROJECT_NAME)"
 PKG_LIST := $(shell go list ${PKG}/... | grep -v /vendor/ | grep -v /api/ | grep -v /cmd/)
 
@@ -31,7 +31,7 @@ cover:
 graph:
 	@echo "generating graph ......"
 	@cp -f cmd/serverNameExample_mixExample/main.go .
-	go-callvis -skipbrowser -format=svg -nostd -file=serverNameExample_mixExample github.com/go-dev-frame/sponge
+	go-callvis -skipbrowser -format=svg -nostd -file=serverNameExample_mixExample github.com/richard8768/sponge
 	@rm -f main.go serverNameExample_mixExample.gv
 
 

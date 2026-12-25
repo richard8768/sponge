@@ -162,7 +162,7 @@ var (
 	wellEndMark   = symbolConvert(endMarkStr)
 
 	// embed FS template file when using
-	selfPackageName = "github.com/go-dev-frame/sponge"
+	selfPackageName = "github.com/richard8768/sponge"
 )
 
 var (
@@ -539,7 +539,7 @@ func getLocalSpongeTemplateVersion() string {
 	if v == "" {
 		return ""
 	}
-	return fmt.Sprintf("github.com/go-dev-frame/sponge %s", v)
+	return fmt.Sprintf("github.com/richard8768/sponge %s", v)
 }
 
 func getEmbedTimeCode(isEmbed bool) string {
@@ -760,7 +760,7 @@ func serverCodeFields(serverType string, moduleName string, serverName string) [
 		},
 		{
 			Old: fmt.Sprintf("go get %s@", moduleName),
-			New: fmt.Sprintf("go get %s@", "github.com/go-dev-frame/sponge"),
+			New: fmt.Sprintf("go get %s@", "github.com/richard8768/sponge"),
 		},
 	}
 }
@@ -896,7 +896,7 @@ func getReadmeContent(moduleName, serverName, serverType, dbDriver string, suite
 func GetGoModFields(moduleName string) []replacer.Field {
 	return []replacer.Field{
 		{
-			Old: "github.com/go-dev-frame/sponge",
+			Old: "github.com/richard8768/sponge",
 			New: moduleName,
 		},
 		{

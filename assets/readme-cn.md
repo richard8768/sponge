@@ -50,7 +50,7 @@ Sponge 适用于构建高性能、可维护的后端系统，特别适合：
 
 ### 快速上手
 
-1. **安装 Sponge**：支持 Windows、macOS、Linux 及 Docker 环境，查看 [**Sponge 安装指南**](https://github.com/go-dev-frame/sponge/blob/main/assets/install-cn.md)。
+1. **安装 Sponge**：支持 Windows、macOS、Linux 及 Docker 环境，查看 [**Sponge 安装指南**](https://github.com/richard8768/sponge/blob/main/assets/install-cn.md)。
 
 2. **打开生成代码 UI 页面**
 
@@ -220,21 +220,21 @@ Sponge 创建的服务代码目录结构遵循 [project-layout](https://github.c
 
 #### 基础示例
 
-- [Web 服务 (基于 SQL, 含 CRUD)](https://github.com/go-dev-frame/sponge_examples/tree/main/1_web-gin-CRUD)
-- [gRPC 微服务 (基于 SQL, 含 CRUD)](https://github.com/go-dev-frame/sponge_examples/tree/main/2_micro-grpc-CRUD)
-- [Web 服务 (基于 Protobuf)](https://github.com/go-dev-frame/sponge_examples/tree/main/3_web-gin-protobuf)
-- [gRPC 微服务 (基于 Protobuf)](https://github.com/go-dev-frame/sponge_examples/tree/main/4_micro-grpc-protobuf)
-- [gRPC 网关服务 (Gateway)](https://github.com/go-dev-frame/sponge_examples/tree/main/5_micro-gin-rpc-gateway)
-- [gRPC+HTTP 微服务 (基于 Protobuf)](https://github.com/go-dev-frame/sponge_examples/tree/main/_10_micro-grpc-http-protobuf)
+- [Web 服务 (基于 SQL, 含 CRUD)](https://github.com/richard8768/sponge_examples/tree/main/1_web-gin-CRUD)
+- [gRPC 微服务 (基于 SQL, 含 CRUD)](https://github.com/richard8768/sponge_examples/tree/main/2_micro-grpc-CRUD)
+- [Web 服务 (基于 Protobuf)](https://github.com/richard8768/sponge_examples/tree/main/3_web-gin-protobuf)
+- [gRPC 微服务 (基于 Protobuf)](https://github.com/richard8768/sponge_examples/tree/main/4_micro-grpc-protobuf)
+- [gRPC 网关服务 (Gateway)](https://github.com/richard8768/sponge_examples/tree/main/5_micro-gin-rpc-gateway)
+- [gRPC+HTTP 微服务 (基于 Protobuf)](https://github.com/richard8768/sponge_examples/tree/main/_10_micro-grpc-http-protobuf)
 
 #### 进阶实战
 
-- [社区后端服务](https://github.com/go-dev-frame/sponge_examples/tree/main/7_community-single)
-- [社区服务微服务拆分](https://github.com/go-dev-frame/sponge_examples/tree/main/8_community-cluster)
-- [电商分布式订单系统](https://github.com/go-dev-frame/sponge_examples/tree/main/9_order-grpc-distributed-transaction)
-- [电商秒杀系统 (DTM + FlashSale)](https://github.com/go-dev-frame/sponge_examples/tree/main/_12_sponge-dtm-flashSale)
-- [电商系统](https://github.com/go-dev-frame/sponge_examples/tree/main/_14_eshop)
-- [家电零售管理](https://github.com/go-dev-frame/sponge_examples/tree/main/_15_appliance_store)
+- [社区后端服务](https://github.com/richard8768/sponge_examples/tree/main/7_community-single)
+- [社区服务微服务拆分](https://github.com/richard8768/sponge_examples/tree/main/8_community-cluster)
+- [电商分布式订单系统](https://github.com/richard8768/sponge_examples/tree/main/9_order-grpc-distributed-transaction)
+- [电商秒杀系统 (DTM + FlashSale)](https://github.com/richard8768/sponge_examples/tree/main/_12_sponge-dtm-flashSale)
+- [电商系统](https://github.com/richard8768/sponge_examples/tree/main/_14_eshop)
+- [家电零售管理](https://github.com/richard8768/sponge_examples/tree/main/_15_appliance_store)
 
 <br>
 

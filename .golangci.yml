@@ -47,7 +47,7 @@ linters:
 
 linters-settings:
   goimports:
-    local-prefixes: github.com/go-dev-frame/sponge
+    local-prefixes: github.com/richard8768/sponge
   gofmt:
     rewrite-rules:
       - pattern: 'interface{}'

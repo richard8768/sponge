@@ -6,10 +6,10 @@
 
 <div align=center>
 
-[![Go Report](https://goreportcard.com/badge/github.com/go-dev-frame/sponge)](https://goreportcard.com/report/github.com/go-dev-frame/sponge)
+[![Go Report](https://goreportcard.com/badge/github.com/richard8768/sponge)](https://goreportcard.com/report/github.com/richard8768/sponge)
 [![codecov](https://codecov.io/gh/go-dev-frame/sponge/branch/main/graph/badge.svg)](https://codecov.io/gh/go-dev-frame/sponge)
-[![Go Reference](https://pkg.go.dev/badge/github.com/go-dev-frame/sponge.svg)](https://pkg.go.dev/github.com/go-dev-frame/sponge)
-[![Go](https://github.com/go-dev-frame/sponge/workflows/Go/badge.svg)](https://github.com/go-dev-frame/sponge/actions)
+[![Go Reference](https://pkg.go.dev/badge/github.com/richard8768/sponge.svg)](https://pkg.go.dev/github.com/richard8768/sponge)
+[![Go](https://github.com/richard8768/sponge/workflows/Go/badge.svg)](https://github.com/richard8768/sponge/actions)
 [![Awesome Go](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/avelino/awesome-go)
 [![License: MIT](https://img.shields.io/github/license/go-dev-frame/sponge)](https://img.shields.io/github/license/go-dev-frame/sponge)
 
@@ -67,7 +67,7 @@ No installation required, experience the code generation feature directly in you
 
 ### Quick Start
 
-1. **Install Sponge**: Supports Windows, macOS, Linux, and Docker environments. View the [**Sponge Installation Guide**](https://github.com/go-dev-frame/sponge/blob/main/assets/install-en.md).
+1. **Install Sponge**: Supports Windows, macOS, Linux, and Docker environments. View the [**Sponge Installation Guide**](https://github.com/richard8768/sponge/blob/main/assets/install-en.md).
 
 2. **Open the Code Generation UI Page**
 
@@ -237,21 +237,21 @@ Click to view the [Official Sponge Documentation](https://go-sponge.com/), cover
 
 #### Basic Examples
 
-- [Web Service (based on SQL, includes CRUD)](https://github.com/go-dev-frame/sponge_examples/tree/main/1_web-gin-CRUD)
-- [gRPC Microservice (based on SQL, includes CRUD)](https://github.com/go-dev-frame/sponge_examples/tree/main/2_micro-grpc-CRUD)
-- [Web Service (based on Protobuf)](https://github.com/go-dev-frame/sponge_examples/tree/main/3_web-gin-protobuf)
-- [gRPC Microservice (based on Protobuf)](https://github.com/go-dev-frame/sponge_examples/tree/main/4_micro-grpc-protobuf)
-- [gRPC Gateway Service (Gateway)](https://github.com/go-dev-frame/sponge_examples/tree/main/5_micro-gin-rpc-gateway)
-- [gRPC+HTTP Microservice (based on Protobuf)](https://github.com/go-dev-frame/sponge_examples/tree/main/_10_micro-grpc-http-protobuf)
+- [Web Service (based on SQL, includes CRUD)](https://github.com/richard8768/sponge_examples/tree/main/1_web-gin-CRUD)
+- [gRPC Microservice (based on SQL, includes CRUD)](https://github.com/richard8768/sponge_examples/tree/main/2_micro-grpc-CRUD)
+- [Web Service (based on Protobuf)](https://github.com/richard8768/sponge_examples/tree/main/3_web-gin-protobuf)
+- [gRPC Microservice (based on Protobuf)](https://github.com/richard8768/sponge_examples/tree/main/4_micro-grpc-protobuf)
+- [gRPC Gateway Service (Gateway)](https://github.com/richard8768/sponge_examples/tree/main/5_micro-gin-rpc-gateway)
+- [gRPC+HTTP Microservice (based on Protobuf)](https://github.com/richard8768/sponge_examples/tree/main/_10_micro-grpc-http-protobuf)
 
 #### Advanced Projects
 
-- [Community Backend Service](https://github.com/go-dev-frame/sponge_examples/tree/main/7_community-single)
-- [Community Service Microservice Split](https://github.com/go-dev-frame/sponge_examples/tree/main/8_community-cluster)
-- [E-commerce Distributed Order System](https://github.com/go-dev-frame/sponge_examples/tree/main/9_order-grpc-distributed-transaction)
-- [E-commerce Flash Sale System (DTM + FlashSale)](https://github.com/go-dev-frame/sponge_examples/tree/main/_12_sponge-dtm-flashSale)
-- [E-shop System](https://github.com/go-dev-frame/sponge_examples/tree/main/_14_eshop)
-- [Appliance Store Management](https://github.com/go-dev-frame/sponge_examples/tree/main/_15_appliance_store)
+- [Community Backend Service](https://github.com/richard8768/sponge_examples/tree/main/7_community-single)
+- [Community Service Microservice Split](https://github.com/richard8768/sponge_examples/tree/main/8_community-cluster)
+- [E-commerce Distributed Order System](https://github.com/richard8768/sponge_examples/tree/main/9_order-grpc-distributed-transaction)
+- [E-commerce Flash Sale System (DTM + FlashSale)](https://github.com/richard8768/sponge_examples/tree/main/_12_sponge-dtm-flashSale)
+- [E-shop System](https://github.com/richard8768/sponge_examples/tree/main/_14_eshop)
+- [Appliance Store Management](https://github.com/richard8768/sponge_examples/tree/main/_15_appliance_store)
 
 <br>
 

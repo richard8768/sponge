@@ -113,7 +113,7 @@ func addTypePbFields(moduleName string) []replacer.Field {
 
 	fields = append(fields, []replacer.Field{
 		{
-			Old:             "github.com/go-dev-frame/sponge",
+			Old:             "github.com/richard8768/sponge",
 			New:             moduleName,
 			IsCaseSensitive: false,
 		},

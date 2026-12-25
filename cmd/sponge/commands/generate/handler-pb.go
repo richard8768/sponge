@@ -308,7 +308,7 @@ func (g *handlerPbGenerator) addFields(r replacer.Replacer) []replacer.Field {
 			New: g.moduleName,
 		},
 		{
-			Old: "github.com/go-dev-frame/sponge",
+			Old: "github.com/richard8768/sponge",
 			New: g.moduleName,
 		},
 		// replace directory name

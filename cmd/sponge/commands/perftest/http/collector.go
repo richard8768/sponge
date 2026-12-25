@@ -1086,7 +1086,7 @@ func printRegisterHelp(testID string, agentNum int) {
 	log.Printf("created new test session: testID=%s, expectedAgents=%d\n", testID, agentNum)
 	log.Printf("waiting for agents to register...\n%s\n\n",
 		color.HiBlackString("[Tip]: run command 'sponge perftest agent -c agent.yml' to register agents, "+
-			"agent.yml file reference: https://github.com/go-dev-frame/sponge/blob/main/cmd/sponge/commands/perftest/agent.yml"))
+			"agent.yml file reference: https://github.com/richard8768/sponge/blob/main/cmd/sponge/commands/perftest/agent.yml"))
 }
 
 type Builder struct {

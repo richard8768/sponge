@@ -25,7 +25,7 @@ A powerful and easy-to-use Go development framework that enables you to effortle
 build stable, reliable, and high-performance backend services with a "low-code" approach.
 Repo: %s
 Docs: %s`,
-			color.HiCyanString("https://github.com/go-dev-frame/sponge"),
+			color.HiCyanString("https://github.com/richard8768/sponge"),
 			color.HiCyanString("https://go-sponge.com")),
 		SilenceErrors: true,
 		SilenceUsage:  true,

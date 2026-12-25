@@ -417,7 +417,7 @@ func (g *httpGenerator) addFields(r replacer.Replacer) []replacer.Field {
 			Old: k8sServiceFileMark,
 			New: k8sServiceFileHTTPCode,
 		},
-		{ // replace github.com/go-dev-frame/sponge/templates/sponge
+		{ // replace github.com/richard8768/sponge/templates/sponge
 			Old: selfPackageName + "/" + r.GetSourcePath(),
 			New: g.moduleName,
 		},
@@ -430,7 +430,7 @@ func (g *httpGenerator) addFields(r replacer.Replacer) []replacer.Field {
 			New: "",
 		},
 		{
-			Old: "github.com/go-dev-frame/sponge",
+			Old: "github.com/richard8768/sponge",
 			New: g.moduleName,
 		},
 		{

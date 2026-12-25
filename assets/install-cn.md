@@ -94,7 +94,7 @@ go env GOBIN  # 验证是否配置成功，如果输出不为空，说明设置�
 
 2. 安装 sponge：
    ```bash
-   go install github.com/go-dev-frame/sponge/cmd/sponge@latest
+   go install github.com/richard8768/sponge/cmd/sponge@latest
    sponge init          # 初始化并安装依赖
    sponge plugins       # 查看已安装的插件
    sponge -v            # 查看版本

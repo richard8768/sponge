@@ -160,7 +160,7 @@ func (g *protobufGenerator) addFields(r replacer.Replacer) []replacer.Field {
 			New: g.codes[parser.CodeTypeProto],
 		},
 		{
-			Old: "github.com/go-dev-frame/sponge",
+			Old: "github.com/richard8768/sponge",
 			New: g.moduleName,
 		},
 		// replace directory name
