@@ -1,4 +1,4 @@
-module github.com/go-dev-frame/sponge
+module github.com/richard8768/sponge
 
 go 1.23.0
 
