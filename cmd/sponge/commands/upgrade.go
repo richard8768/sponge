@@ -125,9 +125,9 @@ func copyToTempDir(targetVersion string) (string, error) {
 	if targetVersion == latestVersion {
 		// find the new version of the sponge code directory
 		arg := fmt.Sprintf("%s/pkg/mod/github.com/richard8768", gopath)
-		if compareVersion(separatedVersion, targetVersion) {
-			arg = strings.ReplaceAll(arg, "richard8768", "zhufuyi")
-		}
+//		if compareVersion(separatedVersion, targetVersion) {
+//			arg = strings.ReplaceAll(arg, "richard8768", "zhufuyi")
+//		}
 		result, err = gobash.Exec("ls", adaptPathDelimiter(arg))
 		if err != nil {
 			return "", fmt.Errorf("execute command failed, %v", err)
@@ -142,9 +142,9 @@ func copyToTempDir(targetVersion string) (string, error) {
 	}
 
 	srcDir := adaptPathDelimiter(fmt.Sprintf("%s/pkg/mod/github.com/richard8768/%s", gopath, spongeDirName))
-	if compareVersion(separatedVersion, targetVersion) {
-		srcDir = strings.ReplaceAll(srcDir, "richard8768", "zhufuyi")
-	}
+//	if compareVersion(separatedVersion, targetVersion) {
+//		srcDir = strings.ReplaceAll(srcDir, "richard8768", "zhufuyi")
+//	}
 	destDir := adaptPathDelimiter(GetSpongeDir() + "/")
 	targetDir := adaptPathDelimiter(destDir + ".sponge")
 
@@ -227,9 +227,9 @@ func getLatestVersion(s string) string {
 func updateSpongeInternalPlugin(targetVersion string) error {
 	ctx, _ := context.WithTimeout(context.Background(), 3*time.Minute) //nolint
 	genGinVersion := "github.com/richard8768/sponge/cmd/protoc-gen-go-gin@" + targetVersion
-	if compareVersion(separatedVersion, targetVersion) {
-		genGinVersion = strings.ReplaceAll(genGinVersion, "richard8768", "zhufuyi")
-	}
+//	if compareVersion(separatedVersion, targetVersion) {
+//		genGinVersion = strings.ReplaceAll(genGinVersion, "richard8768", "zhufuyi")
+//	}
 	result := gobash.Run(ctx, "go", "install", genGinVersion)
 	for v := range result.StdOut {
 		_ = v
@@ -240,9 +240,9 @@ func updateSpongeInternalPlugin(targetVersion string) error {
 
 	ctx, _ = context.WithTimeout(context.Background(), 3*time.Minute) //nolint
 	genRPCVersion := "github.com/richard8768/sponge/cmd/protoc-gen-go-rpc-tmpl@" + targetVersion
-	if compareVersion(separatedVersion, targetVersion) {
-		genRPCVersion = strings.ReplaceAll(genRPCVersion, "richard8768", "zhufuyi")
-	}
+//	if compareVersion(separatedVersion, targetVersion) {
+//		genRPCVersion = strings.ReplaceAll(genRPCVersion, "richard8768", "zhufuyi")
+//	}
 	result = gobash.Run(ctx, "go", "install", genRPCVersion)
 	for v := range result.StdOut {
 		_ = v
@@ -255,9 +255,9 @@ func updateSpongeInternalPlugin(targetVersion string) error {
 	if !strings.HasPrefix(targetVersion, "v1") {
 		ctx, _ = context.WithTimeout(context.Background(), 3*time.Minute) //nolint
 		genJSONVersion := "github.com/richard8768/sponge/cmd/protoc-gen-json-field@" + targetVersion
-		if compareVersion(separatedVersion, targetVersion) {
-			genJSONVersion = strings.ReplaceAll(genJSONVersion, "richard8768", "zhufuyi")
-		}
+//		if compareVersion(separatedVersion, targetVersion) {
+//			genJSONVersion = strings.ReplaceAll(genJSONVersion, "richard8768", "zhufuyi")
+//		}
 		result = gobash.Run(ctx, "go", "install", genJSONVersion)
 		for v := range result.StdOut {
 			_ = v
