@@ -19,6 +19,11 @@ go env GOBIN
 # If not set, configure it (modify the example path according to your actual setup)
 go env -w GOBIN=D:\go\bin
 # Then add the GOBIN path to the system PATH environment variable
+
+# Check if CGO_ENABLED is set to 0, If not set, configure it
+go env -w CGO_ENABLED=0
+go env CGO_ENABLED
+
 ```
 
 <br>

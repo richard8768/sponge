@@ -24,6 +24,11 @@ go env GOBIN
 # 若未设置，请配置（根据实际修改示例路径）
 go env -w GOBIN=D:\go\bin
 # 然后将 GOBIN 路径添加到系统 PATH 环境变量
+
+# 检查 CGO_ENABLED 的值是否设置为0 若未设置，请配置
+go env -w CGO_ENABLED=0
+go env CGO_ENABLED
+
 ```
 
 <br>
