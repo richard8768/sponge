@@ -90,9 +90,9 @@ func runUpgrade(targetVersion string) (string, error) {
 func runUpgradeCommand(targetVersion string) error {
 	ctx, _ := context.WithTimeout(context.Background(), time.Minute*3) //nolint
 	spongeVersion := "github.com/richard8768/sponge/cmd/sponge@" + targetVersion
-	if compareVersion(separatedVersion, targetVersion) {
-		spongeVersion = strings.ReplaceAll(spongeVersion, "richard8768", "zhufuyi")
-	}
+//	if compareVersion(separatedVersion, targetVersion) {
+//		spongeVersion = strings.ReplaceAll(spongeVersion, "richard8768", "zhufuyi")
+//	}
 	result := gobash.Run(ctx, "go", "install", spongeVersion)
 	for v := range result.StdOut {
 		_ = v
